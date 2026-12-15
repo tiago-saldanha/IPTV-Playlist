@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/tiago-saldanha/IPTV-Playlist/main/epg.xml"
 
 #EXTINF:-1 tvg-id="SBT.RJ" tvg-name="SBT RJ" tvg-logo="https://www.tvlogo.org/brazil/sbt-br.png" group-title="Canais Abertos",SBT RJ
 https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE tv SYSTEM "xmltv.dtd">
+<tv generator-info-name="IPTV Playlist">
+  <channel id="SBT.RJ">
+    <display-name>SBT RJ</display-name>
+    <icon src="https://www.tvlogo.org/brazil/sbt-br.png" />
+  </channel>
+  <channel id="Pluto.TV.Comédia">
+    <display-name>Pluto TV Comédia</display-name>
+    <icon src="https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png" />
+  </channel>
+  <channel id="Animal.Planet">
+    <display-name>Animal Planet</display-name>
+    <icon src="https://www.tvlogo.org/united-states/animal-planet-us.png" />
+  </channel>
+  <channel id="Discovery.Theater">
+    <display-name>Discovery Theater</display-name>
+    <icon src="https://www.tvlogo.org/brazil/discovery-theater-br.png" />
+  </channel>
+  <channel id="History">
+    <display-name>History</display-name>
+    <icon src="https://www.tvlogo.org/international/history-int.png" />
+  </channel>
+  <channel id="ESPN">
+    <display-name>ESPN</display-name>
+    <icon src="https://www.tvlogo.org/international/espn-int.png" />
+  </channel>
+  <channel id="ESPN.4">
+    <display-name>ESPN 4</display-name>
+    <icon src="https://www.tvlogo.org/brazil/espn-4-br.png" />
+  </channel>
+  <channel id="NBA">
+    <display-name>NBA</display-name>
+    <icon src="https://www.tvlogo.org/united-states/nba-tv-us.png" />
+  </channel>
+  <channel id="Poker.GO">
+    <display-name>Poker GO</display-name>
+    <icon src="https://www.tvlogo.org/united-states/pokergo-us.png" />
+  </channel>
+  <channel id="HBO">
+    <display-name>HBO</display-name>
+    <icon src="https://www.tvlogo.org/brazil/hbo-br.png" />
+  </channel>
+  <channel id="HBO.2">
+    <display-name>HBO 2</display-name>
+    <icon src="https://www.tvlogo.org/brazil/hbo-2-br.png" />
+  </channel>
+  <channel id="HBO.Family">
+    <display-name>HBO Family</display-name>
+    <icon src="https://www.tvlogo.org/brazil/hbo-family-br.png" />
+  </channel>
+  <channel id="HBO.Mundi">
+    <display-name>HBO Mundi</display-name>
+    <icon src="https://www.tvlogo.org/brazil/hbo-mundi-br.png" />
+  </channel>
+  <channel id="HBO.Plus">
+    <display-name>HBO Plus</display-name>
+    <icon src="https://www.tvlogo.org/brazil/hbo-plus-br.png" />
+  </channel>
+  <channel id="HBO.Pop">
+    <display-name>HBO Pop</display-name>
+    <icon src="https://www.tvlogo.org/brazil/hbo-pop-br.png" />
+  </channel>
+  <channel id="HBO.Signature">
+    <display-name>HBO Signature</display-name>
+    <icon src="https://www.tvlogo.org/brazil/hbo-signature-br.png" />
+  </channel>
+  <channel id="Sony.Movies">
+    <display-name>Sony Movies</display-name>
+    <icon src="https://www.tvlogo.org/brazil/sony-movies-br.png" />
+  </channel>
+  <channel id="Space">
+    <display-name>Space</display-name>
+    <icon src="https://www.tvlogo.org/brazil/space-br.png" />
+  </channel>
+  <channel id="TNT">
+    <display-name>TNT</display-name>
+    <icon src="https://www.tvlogo.org/brazil/tnt-br.png" />
+  </channel>
+  <channel id="Telecine.Action">
+    <display-name>Telecine Action</display-name>
+    <icon src="https://www.tvlogo.org/brazil/tele-cine-action-br.png" />
+  </channel>
+  <channel id="Telecine.Cult">
+    <display-name>Telecine Cult</display-name>
+    <icon src="https://www.tvlogo.org/brazil/tele-cine-cult-br.png" />
+  </channel>
+  <channel id="Telecine.Fun">
+    <display-name>Telecine Fun</display-name>
+    <icon src="https://www.tvlogo.org/brazil/tele-cine-fun-br.png" />
+  </channel>
+  <channel id="Telecine.Premium">
+    <display-name>Telecine Premium</display-name>
+    <icon src="https://www.tvlogo.org/brazil/tele-cine-premium-br.png" />
+  </channel>
+  <channel id="Telecine.Touch">
+    <display-name>Telecine Touch</display-name>
+    <icon src="https://www.tvlogo.org/brazil/tele-cine-touch-br.png" />
+  </channel>
+  <channel id="TV.Video.News">
+    <display-name>TV Video News</display-name>
+  </channel>
+  <channel id="AXN">
+    <display-name>AXN</display-name>
+    <icon src="https://www.tvlogo.org/brazil/axn-br.png" />
+  </channel>
+  <channel id="Sony.Channel">
+    <display-name>Sony Channel</display-name>
+    <icon src="https://www.tvlogo.org/brazil/sony-channel-br.png" />
+  </channel>
+  <channel id="TNT.Novelas">
+    <display-name>TNT Novelas</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/tnt-novelas-br.png" />
+  </channel>
+  <channel id="TNT.Series">
+    <display-name>TNT Series</display-name>
+    <icon src="https://www.tvlogo.org/brazil/tnt-series-br.png" />
+  </channel>
+</tv>
