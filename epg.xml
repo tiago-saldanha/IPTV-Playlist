@@ -115,16 +115,6 @@
     <display-name>TNT Series</display-name>
     <icon src="https://www.tvlogo.org/brazil/tnt-series-br.png" />
   </channel>
-  <programme start="20261215144000 -0300" stop="20261215153000 -0300" channel="AXN">
-    <title lang="pt">C.S.I</title>
-    <sub-title lang="pt">Organ Grinder</sub-title>
-    <desc lang="pt">Quando o corpo de Bob Fairmont, dono de uma imobiliária, é encontrado no elevador de um hotel, a equipe descobre que a cena do crime foi adulterada e que trocaram as roupas da vítima.</desc>
-    <length units="minutes">3000</length>
-    <episode-num system="xmltv_ns">2.11.</episode-num>
-    <rating system="Brazil">
-      <value>[14]</value>
-    </rating>
-  </programme>
   <programme start="20261215153000 -0300" stop="20261215162000 -0300" channel="AXN">
     <title lang="pt">C.S.I</title>
     <sub-title lang="pt">You've Got Male</sub-title>
