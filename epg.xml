@@ -8990,14 +8990,6 @@
       <value>[12]</value>
     </rating>
   </programme>
-  <programme start="20261215124000 -0300" stop="20261215152000 -0300" channel="Sony.Channel">
-    <title lang="pt">2012</title>
-    <desc lang="pt">No ano de 2012, como previu o antigo Calendário Maia, um cataclismo faz com que o mundo chegue a seu fim. No meio dos acontecimentos apocalípticos, o escritor Tony Curtis começa uma viagem desesperada para salvar sua família.</desc>
-    <length units="minutes">9600</length>
-    <rating system="Brazil">
-      <value>[12]</value>
-    </rating>
-  </programme>
   <programme start="20261215152000 -0300" stop="20261215155000 -0300" channel="Sony.Channel">
     <title lang="pt">Eu, A Patroa e as Crianças</title>
     <sub-title lang="pt">Sem Regras</sub-title>
@@ -14785,14 +14777,6 @@
   <programme start="20261219000000 -0300" stop="20261219235959 -0300" channel="Telecine.Fun">
     <title lang="pt">Programação indisponível</title>
     <length units="minutes">86399</length>
-  </programme>
-  <programme start="20261215130000 -0300" stop="20261215152000 -0300" channel="Telecine.Premium">
-    <title lang="pt">Os Mortos Não Matam</title>
-    <desc lang="pt">Vivienne é uma mulher forte e independente que conhece Holger, um imigrante dinamarquês. Os dois se apaixonam perdidamente, mas a decisão dele de lutar na Guerra Civil acaba os afastando.</desc>
-    <length units="minutes">8400</length>
-    <rating system="Brazil">
-      <value>[16]</value>
-    </rating>
   </programme>
   <programme start="20261215152000 -0300" stop="20261215165000 -0300" channel="Telecine.Premium">
     <title lang="pt">Amigas De Sorte</title>
