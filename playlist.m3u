@@ -1,0 +1,88 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="SBT.RJ" tvg-name="SBT RJ" tvg-logo="https://www.tvlogo.org/brazil/sbt-br.png" group-title="Canais Abertos",SBT RJ
+https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
+
+#EXTINF:-1 tvg-id="Pluto.TV.Comédia" tvg-name="Pluto TV Comédia" tvg-logo="https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png" group-title="Comédia",Pluto TV Comédia
+https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
+
+#EXTINF:-1 tvg-id="Animal.Planet" tvg-name="Animal Planet" tvg-logo="https://www.tvlogo.org/united-states/animal-planet-us.png" group-title="Documentários",Animal Planet
+http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
+
+#EXTINF:-1 tvg-id="Discovery.Theater" tvg-name="Discovery Theater" tvg-logo="https://www.tvlogo.org/brazil/discovery-theater-br.png" group-title="Documentários",Discovery Theater
+http://181.224.200.5:2277/play/a0bj/index.m3u8
+
+#EXTINF:-1 tvg-id="History" tvg-name="History" tvg-logo="https://www.tvlogo.org/international/history-int.png" group-title="Documentários",History
+http://170.83.16.50/HISTORY/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN" tvg-name="ESPN" tvg-logo="https://www.tvlogo.org/international/espn-int.png" group-title="Esportes",ESPN
+https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.4" tvg-name="ESPN 4" tvg-logo="https://www.tvlogo.org/brazil/espn-4-br.png" group-title="Esportes",ESPN 4
+http://181.78.197.59:8000/play/a07n/index.m3u8
+
+#EXTINF:-1 tvg-id="NBA" tvg-name="NBA" tvg-logo="https://www.tvlogo.org/united-states/nba-tv-us.png" group-title="Esportes",NBA
+http://23.237.104.106:8080/USA_NBA/index.m3u8
+
+#EXTINF:-1 tvg-id="Poker.GO" tvg-name="Poker GO" tvg-logo="https://www.tvlogo.org/united-states/pokergo-us.png" group-title="Esportes",Poker GO
+https://jmp2.uk/plu-5fc54366b04b2300072e31af.m3u8
+
+#EXTINF:-1 tvg-id="HBO" tvg-name="HBO" tvg-logo="https://www.tvlogo.org/brazil/hbo-br.png" group-title="Filmes",HBO
+https://streaming.sattvgo.com.br/HBO/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HBO.2" tvg-name="HBO 2" tvg-logo="https://www.tvlogo.org/brazil/hbo-2-br.png" group-title="Filmes",HBO 2
+https://streaming.sattvgo.com.br/HBO2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HBO.Family" tvg-name="HBO Family" tvg-logo="https://www.tvlogo.org/brazil/hbo-family-br.png" group-title="Filmes",HBO Family
+https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HBO.Mundi" tvg-name="HBO Mundi" tvg-logo="https://www.tvlogo.org/brazil/hbo-mundi-br.png" group-title="Filmes",HBO Mundi
+https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HBO.Plus" tvg-name="HBO Plus" tvg-logo="https://www.tvlogo.org/brazil/hbo-plus-br.png" group-title="Filmes",HBO Plus
+https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HBO.Pop" tvg-name="HBO Pop" tvg-logo="https://www.tvlogo.org/brazil/hbo-pop-br.png" group-title="Filmes",HBO Pop
+https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
+
+#EXTINF:-1 tvg-id="HBO.Signature" tvg-name="HBO Signature" tvg-logo="https://www.tvlogo.org/brazil/hbo-signature-br.png" group-title="Filmes",HBO Signature
+https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Sony.Movies" tvg-name="Sony Movies" tvg-logo="https://www.tvlogo.org/brazil/sony-movies-br.png" group-title="Filmes",Sony Movies
+http://170.83.16.50/SONY_MOVIES/index.m3u8
+
+#EXTINF:-1 tvg-id="Space" tvg-name="Space" tvg-logo="https://www.tvlogo.org/brazil/space-br.png" group-title="Filmes",Space
+https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TNT" tvg-name="TNT" tvg-logo="https://www.tvlogo.org/brazil/tnt-br.png" group-title="Filmes",TNT
+https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Telecine.Action" tvg-name="Telecine Action" tvg-logo="https://www.tvlogo.org/brazil/tele-cine-action-br.png" group-title="Filmes",Telecine Action
+http://46.151.196.223:14326
+
+#EXTINF:-1 tvg-id="Telecine.Cult" tvg-name="Telecine Cult" tvg-logo="https://www.tvlogo.org/brazil/tele-cine-cult-br.png" group-title="Filmes",Telecine Cult
+http://45.185.15.154:9080/stream/64/index.m3u8
+
+#EXTINF:-1 tvg-id="Telecine.Fun" tvg-name="Telecine Fun" tvg-logo="https://www.tvlogo.org/brazil/tele-cine-fun-br.png" group-title="Filmes",Telecine Fun
+http://45.185.15.154:9080/stream/63/index.m3u8
+
+#EXTINF:-1 tvg-id="Telecine.Premium" tvg-name="Telecine Premium" tvg-logo="https://www.tvlogo.org/brazil/tele-cine-premium-br.png" group-title="Filmes",Telecine Premium
+http://45.185.15.154:9080/stream/28/index.m3u8
+
+#EXTINF:-1 tvg-id="Telecine.Touch" tvg-name="Telecine Touch" tvg-logo="https://www.tvlogo.org/brazil/tele-cine-touch-br.png" group-title="Filmes",Telecine Touch
+http://45.185.15.154:9080/stream/29/index.m3u8
+
+#EXTINF:-1 tvg-id="TV.Video.News" tvg-name="TV Video News" tvg-logo="" group-title="Notícias",TV Video News
+https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AXN" tvg-name="AXN" tvg-logo="https://www.tvlogo.org/brazil/axn-br.png" group-title="Séries",AXN
+http://170.83.16.50/AXN/index.m3u8
+
+#EXTINF:-1 tvg-id="Sony.Channel" tvg-name="Sony Channel" tvg-logo="https://www.tvlogo.org/brazil/sony-channel-br.png" group-title="Séries",Sony Channel
+http://170.83.16.50/SONY_CHANNEL/index.m3u8
+
+#EXTINF:-1 tvg-id="TNT.Novelas" tvg-name="TNT Novelas" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/tnt-novelas-br.png" group-title="Séries",TNT Novelas
+https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TNT.Series" tvg-name="TNT Series" tvg-logo="https://www.tvlogo.org/brazil/tnt-series-br.png" group-title="Séries",TNT Series
+https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8
